@@ -1,0 +1,2 @@
+Hello Java InputStream!
+This is a byte stream example.

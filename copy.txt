@@ -1,0 +1,5 @@
+Hello Java File I/O!
+My Name is Sunny.
+I am learning Java Programming.
+This is appended text.
+Java File Handling is Easy.
